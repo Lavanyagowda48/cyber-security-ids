@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+plotly
+joblib
+streamlit-option-menu
+scikit-learn
+folium
+streamlit-folium
